@@ -9,9 +9,9 @@
         "docs:preview": "vitepress preview"
     },
     "devDependencies": {
-        "@types/node": "^26.6.6",
-        "mermaid": "^12.3.0",
-        "sass": "^1.108.2",
+        "@types/node": "^26.6.12",
+        "mermaid": "^12.4.1",
+        "sass": "^1.109.0",
         "vitepress": "^1.6.3",
         "vitepress-plugin-mermaid": "^2.0.17"
     }
