@@ -70,7 +70,7 @@ sea-orm-migration = { version = "2.0", features = [
 ] }
 actix-web = "4.13"
 actix-files = "0.7"
-actix-ws = "0.4"
+actix-ws = "0.5"
 actix-multipart = "0.8.1"
 actix-cors = "0.7"
 base64 = "0.23"
